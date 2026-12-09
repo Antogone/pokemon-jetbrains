@@ -13,7 +13,7 @@ import java.util.zip.ZipInputStream
  */
 object PokemonMedia {
     // Bump when the bundled media.zip changes to force re-extraction.
-    private const val MEDIA_VERSION = "1.0.0"
+    private const val MEDIA_VERSION = "1.2.0"
 
     @Synchronized
     fun mediaDir(): Path {

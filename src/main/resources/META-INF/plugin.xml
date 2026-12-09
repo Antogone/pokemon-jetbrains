@@ -9,7 +9,7 @@
         Pokémon behave exactly like they do in VS Code.
         <h3>Features</h3>
         <ul>
-            <li>Spawn any of <b>565 Pokémon from generations 1&ndash;4</b>, searchable by name.</li>
+            <li>Spawn any of <b>634 Pokémon from generations 1&ndash;5</b>, searchable by name.</li>
             <li><b>Random spawn</b> with authentic 1-in-8192 shiny odds &mdash; shiny variants included ✨</li>
             <li>Pokémon walk around, take naps, and <b>befriend each other</b> ❤️</li>
             <li>Four sprite sizes: nano, small, medium, large.</li>
@@ -24,7 +24,7 @@
         </p>
         <p>
             Works in PyCharm, DataSpell, IntelliJ IDEA, WebStorm, and every other
-            IntelliJ-Platform IDE (2024.2+).
+            IntelliJ-Platform IDE (2026.3+).
         </p>
         <p>
             Credits: all Pokémon logic, sprites and assets come from the MIT-licensed
@@ -35,6 +35,8 @@
         </p>
     ]]></description>
     <depends>com.intellij.modules.platform</depends>
+    <!-- Since 2026.2 com.intellij.ui.jcef lives in the bundled "Web Browser (JCEF)" plugin. -->
+    <depends>com.intellij.modules.jcef</depends>
     <extensions defaultExtensionNs="com.intellij">
         <toolWindow id="Pokemon"
                     anchor="right"

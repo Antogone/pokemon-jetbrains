@@ -100,7 +100,12 @@ class PokemonBrowserPanel(private val project: Project) : Disposable {
             return
         }
         for ((type, color) in defaults) {
-            val entry = PokemonCatalog.entries.find { it.type == type } ?: continue
+            if (type == PokemonCatalog.RANDOM_TYPE) {
+                val entry = PokemonCatalog.entries.random()
+                spawnPokemon(entry, PokemonCatalog.maybeMakeShiny(entry))
+                continue
+            }
+            val entry = PokemonCatalog.find(type) ?: continue
             spawnPokemon(entry, color)
         }
     }

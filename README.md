@@ -2,17 +2,16 @@
 
 A port of [jakobhoeg/vscode-pokemon](https://github.com/jakobhoeg/vscode-pokemon) to
 JetBrains IDEs — **PyCharm**, **DataSpell**, IntelliJ IDEA, WebStorm, and any other
-IntelliJ-Platform IDE (2024.2+).
+IntelliJ-Platform IDE (2026.3+).
 
-Walking pixel-art Pokémon (generations 1–4, 565 species) live in a **Pokemon tool
+Walking pixel-art Pokémon (generations 1–5, 634 species) live in a **Pokemon tool
 window**, with selectable sprite sizes, themed backgrounds (forest, castle, beach),
 shiny variants (authentic 1-in-8192 odds on random spawns), Pokémon friendships,
 and a roster that survives IDE restarts.
 
 ## Install
 
-1. Grab `pokemon-jetbrains-<version>.zip` (from the
-   [releases](../../releases) page, or build it yourself — see below).
+1. Grab `pokemon-jetbrains-<version>.zip` from the [releases](../../releases) page.
 2. In the IDE: **Settings → Plugins → ⚙️ → Install Plugin from Disk…** and pick the zip.
 3. Restart the IDE, then open the **Pokemon** tool window (right sidebar).
 
@@ -23,7 +22,8 @@ and a roster that survives IDE restarts.
 - Gear (⚙️) menu: Pokémon size, background theme, roll call, remove all, settings.
 - **Settings → Tools → Pokemon**: size, theme, and a **Default Pokemon** list —
   the equivalent of vscode-pokemon's `defaultPokemon` setting. Whenever the panel
-  opens with an empty roster, these Pokémon are spawned automatically.
+  opens with an empty roster, these Pokémon are spawned automatically. Pick
+  **Random Pokemon** at the top of the list for a surprise each time.
 
 Your current roster is saved automatically to the IDE config
 (`<IDE config dir>/options/pokemon-jetbrains.xml`).

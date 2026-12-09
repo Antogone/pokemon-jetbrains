@@ -12,7 +12,6 @@ import com.intellij.openapi.project.Project
 import com.intellij.openapi.ui.popup.JBPopupFactory
 import com.intellij.openapi.wm.ToolWindow
 import com.intellij.openapi.wm.ToolWindowFactory
-import com.intellij.ui.SimpleListCellRenderer
 import com.intellij.ui.components.JBLabel
 import com.intellij.ui.jcef.JBCefApp
 import com.intellij.ui.content.ContentFactory
@@ -21,9 +20,9 @@ import javax.swing.SwingConstants
 class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
 
     override fun createToolWindowContent(project: Project, toolWindow: ToolWindow) {
-        if (!JBCefApp.isSupported()) {
+        if (!isJcefAvailable()) {
             val label = JBLabel(
-                "JCEF browser is not supported in this IDE runtime, Pokemon cannot start.",
+                "JCEF browser is not available in this IDE runtime, Pokemon cannot start.",
                 SwingConstants.CENTER,
             )
             toolWindow.contentManager.addContent(
@@ -55,6 +54,17 @@ class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
         )
     }
 
+    /**
+     * True when com.intellij.ui.jcef is both loadable and usable. The NoClassDefFoundError guard
+     * matters because JCEF is a bundled plugin since 2026.2: if it is disabled or missing, the
+     * class is simply absent and we want an explanatory panel, not a plugin init failure.
+     */
+    private fun isJcefAvailable(): Boolean = try {
+        JBCefApp.isSupported()
+    } catch (e: NoClassDefFoundError) {
+        false
+    }
+
     private fun spawnPokemonAction(panel: PokemonBrowserPanel) =
         object : DumbAwareAction("Spawn Pokemon", "Choose a Pokemon to spawn", AllIcons.General.Add) {
             override fun actionPerformed(e: AnActionEvent) {
@@ -62,7 +72,7 @@ class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
                 JBPopupFactory.getInstance()
                     .createPopupChooserBuilder(entries)
                     .setTitle("Spawn Pokemon")
-                    .setRenderer(SimpleListCellRenderer.create("") { "#${it.id}  ${it.name}" })
+                    .setRenderer(textRenderer<PokemonEntry> { it.displayLabel() })
                     .setNamerForFiltering { it.name }
                     .setItemChosenCallback { entry -> chooseColorAndSpawn(e, panel, entry) }
                     .createPopup()
@@ -71,7 +81,7 @@ class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
         }
 
     private fun chooseColorAndSpawn(e: AnActionEvent, panel: PokemonBrowserPanel, entry: PokemonEntry) {
-        val colors = entry.possibleColors.filter { it != "null" }
+        val colors = PokemonCatalog.colorsOf(entry)
         if (colors.size <= 1) {
             spawn(panel, entry, colors.firstOrNull() ?: "default")
             return
@@ -94,18 +104,9 @@ class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
                 // Pick host-side like VS Code does; the webview's own
                 // spawn-random-pokemon handler sends a broken generation string.
                 val entry = PokemonCatalog.entries.random()
-                spawn(panel, entry, maybeMakeShiny(entry))
+                spawn(panel, entry, PokemonCatalog.maybeMakeShiny(entry))
             }
         }
-
-    /** Same odds as upstream's maybeMakeShiny (1 in 8192, the authentic game odds). */
-    private fun maybeMakeShiny(entry: PokemonEntry): String {
-        val colors = entry.possibleColors.filter { it != "null" }
-        if ("shiny" in colors && (0 until 8192).random() == 0) {
-            return "shiny"
-        }
-        return colors.firstOrNull() ?: "default"
-    }
 
     private fun removePokemonAction(project: Project, panel: PokemonBrowserPanel) =
         object : DumbAwareAction("Remove Pokemon", "Choose a Pokemon to remove", AllIcons.General.Remove) {
@@ -122,7 +123,7 @@ class PokemonToolWindowFactory : ToolWindowFactory, DumbAware {
                         JBPopupFactory.getInstance()
                             .createPopupChooserBuilder(list)
                             .setTitle("Remove Pokemon")
-                            .setRenderer(SimpleListCellRenderer.create("") { "${it.name} (${it.color} ${it.type})" })
+                            .setRenderer(textRenderer<PokemonListEntry> { "${it.name} (${it.color} ${it.type})" })
                             .setItemChosenCallback { chosen ->
                                 panel.postMessage(mapOf("command" to "delete-pokemon", "name" to chosen.name))
                             }

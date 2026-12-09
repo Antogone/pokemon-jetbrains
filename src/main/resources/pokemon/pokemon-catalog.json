@@ -6212,5 +6212,695 @@
    "default",
    "shiny"
   ]
+ },
+ {
+  "type": "victini",
+  "name": "Victini",
+  "id": 494,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "patrat",
+  "name": "Patrat",
+  "id": 504,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "watchog",
+  "name": "Watchog",
+  "id": 505,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "herdier",
+  "name": "Herdier",
+  "id": 507,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "liepard",
+  "name": "Liepard",
+  "id": 510,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "pansage",
+  "name": "Pansage",
+  "id": 511,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "pansear",
+  "name": "Pansear",
+  "id": 513,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "panpour",
+  "name": "Panpour",
+  "id": 515,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "munna",
+  "name": "Munna",
+  "id": 517,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "musharna",
+  "name": "Musharna",
+  "id": 518,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "pidove",
+  "name": "Pidove",
+  "id": 519,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "zebstrika",
+  "name": "Zebstrika",
+  "id": 523,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "boldore",
+  "name": "Boldore",
+  "id": 525,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "woobat",
+  "name": "Woobat",
+  "id": 527,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "drilbur",
+  "name": "Drilbur",
+  "id": 529,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "audino",
+  "name": "Audino",
+  "id": 531,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "gurdurr",
+  "name": "Gurdurr",
+  "id": 533,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "tympole",
+  "name": "Tympole",
+  "id": 535,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "throh",
+  "name": "Throh",
+  "id": 538,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "sawk",
+  "name": "Sawk",
+  "id": 539,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "leavanny",
+  "name": "Leavanny",
+  "id": 542,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "scolipede",
+  "name": "Scolipede",
+  "id": 545,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "cottonee",
+  "name": "Cottonee",
+  "id": 546,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "petilil",
+  "name": "Petilil",
+  "id": 548,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "basculin_red_striped",
+  "name": "Basculin (Red-Striped Form)",
+  "id": 550,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "basculin_blue_striped",
+  "name": "Basculin (Blue-Striped Form)",
+  "id": 550,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "krokorok",
+  "name": "Krokorok",
+  "id": 552,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "krookodile",
+  "name": "Krookodile",
+  "id": 553,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "maractus",
+  "name": "Maractus",
+  "id": 556,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "crustle",
+  "name": "Crustle",
+  "id": 558,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "scraggy",
+  "name": "Scraggy",
+  "id": 559,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "sigilyph",
+  "name": "Sigilyph",
+  "id": 561,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "tirtouga",
+  "name": "Tirtouga",
+  "id": 564,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "garbodor",
+  "name": "Garbodor",
+  "id": 569,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "zorua",
+  "name": "Zorua",
+  "id": 570,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "minccino",
+  "name": "Minccino",
+  "id": 572,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "gothorita",
+  "name": "Gothorita",
+  "id": 575,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "duosion",
+  "name": "Duosion",
+  "id": 578,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "ducklett",
+  "name": "Ducklett",
+  "id": 580,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "vanillish",
+  "name": "Vanillish",
+  "id": 583,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "deerling_spring",
+  "name": "Deerling (Spring Form)",
+  "id": 585,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "deerling_summer",
+  "name": "Deerling (Summer Form)",
+  "id": 585,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "deerling_autumn",
+  "name": "Deerling (Autumn Form)",
+  "id": 585,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "deerling_winter",
+  "name": "Deerling (Winter Form)",
+  "id": 585,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "emolga",
+  "name": "Emolga",
+  "id": 587,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "karrablast",
+  "name": "Karrablast",
+  "id": 588,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "alomomola",
+  "name": "Alomomola",
+  "id": 594,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "galvantula",
+  "name": "Galvantula",
+  "id": 596,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "klang",
+  "name": "Klang",
+  "id": 600,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "elgyem",
+  "name": "Elgyem",
+  "id": 605,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "litwick",
+  "name": "Litwick",
+  "id": 607,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "axew",
+  "name": "Axew",
+  "id": 610,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "cubchoo",
+  "name": "Cubchoo",
+  "id": 613,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "shelmet",
+  "name": "Shelmet",
+  "id": 616,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "stunfisk",
+  "name": "Stunfisk",
+  "id": 618,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "mienfoo",
+  "name": "Mienfoo",
+  "id": 619,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "druddigon",
+  "name": "Druddigon",
+  "id": 621,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "golett",
+  "name": "Golett",
+  "id": 622,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "pawniard",
+  "name": "Pawniard",
+  "id": 624,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "bouffalant",
+  "name": "Bouffalant",
+  "id": 626,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "braviary",
+  "name": "Braviary",
+  "id": 628,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "mandibuzz",
+  "name": "Mandibuzz",
+  "id": 630,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "heatmor",
+  "name": "Heatmor",
+  "id": 631,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "durant",
+  "name": "Durant",
+  "id": 632,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "cobalion",
+  "name": "Cobalion",
+  "id": 638,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "terrakion",
+  "name": "Terrakion",
+  "id": 639,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "virizion",
+  "name": "Virizion",
+  "id": 640,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "keldeo",
+  "name": "Keldeo",
+  "id": 647,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
+ },
+ {
+  "type": "meloetta",
+  "name": "Meloetta",
+  "id": 648,
+  "generation": "gen5",
+  "originalSpriteSize": 32,
+  "possibleColors": [
+   "default"
+  ]
  }
 ]

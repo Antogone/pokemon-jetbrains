@@ -4,7 +4,6 @@ import com.intellij.openapi.options.Configurable
 import com.intellij.openapi.ui.ComboBox
 import com.intellij.openapi.ui.popup.JBPopupFactory
 import com.intellij.ui.AnActionButton
-import com.intellij.ui.SimpleListCellRenderer
 import com.intellij.ui.ToolbarDecorator
 import com.intellij.ui.components.JBList
 import com.intellij.util.ui.FormBuilder
@@ -33,7 +32,7 @@ class PokemonConfigurable : Configurable {
         themeCombo = themes
 
         val list = JBList(listModel)
-        list.cellRenderer = SimpleListCellRenderer.create("") { displayName(it) }
+        list.cellRenderer = textRenderer(::displayName)
         list.setEmptyText("No default Pokemon (panel starts empty)")
 
         val decorated = ToolbarDecorator.createDecorator(list)
@@ -56,19 +55,20 @@ class PokemonConfigurable : Configurable {
     }
 
     private fun displayName(spec: Pair<String, String>): String {
-        val entry = PokemonCatalog.entries.find { it.type == spec.first }
+        if (spec.first == PokemonCatalog.RANDOM_TYPE) return "Random Pokemon (1-in-8192 shiny odds)"
+        val entry = PokemonCatalog.find(spec.first)
         val name = entry?.name ?: spec.first
         return if (spec.second == "default") name else "$name (${spec.second})"
     }
 
     private fun showAddPopup(button: AnActionButton) {
         JBPopupFactory.getInstance()
-            .createPopupChooserBuilder(PokemonCatalog.entries)
+            .createPopupChooserBuilder(listOf(PokemonCatalog.randomEntry) + PokemonCatalog.entries)
             .setTitle("Add Default Pokemon")
-            .setRenderer(SimpleListCellRenderer.create("") { "#${it.id}  ${it.name}" })
+            .setRenderer(textRenderer<PokemonEntry> { it.displayLabel() })
             .setNamerForFiltering { it.name }
             .setItemChosenCallback { entry ->
-                val colors = entry.possibleColors.filter { it != "null" }
+                val colors = PokemonCatalog.colorsOf(entry)
                 if (colors.size <= 1) {
                     listModel.addElement(entry.type to (colors.firstOrNull() ?: "default"))
                 } else {
